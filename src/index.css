@@ -1,0 +1,61 @@
+:root{
+    --bg: #0f1117;
+    --sidebar-bg: #161922;
+    --card-bg: #1c202b;
+    --text: #f3f4f6;
+    --text-muted: #9ca3af;
+    --border: #2b3040;
+    --accent: #8b5cf6;
+}
+.bg{
+    background-color: var(--bg);
+}
+.cbg{
+    background-color: var(--card-bg);
+}
+.txt{
+    color: var(--text);
+}
+.mtxt{
+    color: var(--text-muted);
+}
+.brd{
+    border-color: var(--border);
+}
+.flex{
+    display: flex;
+}
+.grd{
+    display: grid;
+}
+.int{
+    filter: invert(100%);
+}
+.cnt{
+    justify-content: center;
+    align-items: center;
+}
+.wdt{
+    width: 100%;
+}
+.text-center{
+    text-align: center;
+}
+.cur{
+    cursor: pointer;
+}
+.rnd{
+    border-radius: 8px;
+}
+.bold{
+    font-weight: bold;
+}
+.spc{
+    justify-content: space-between;
+}
+.inc-amt {
+  color: #22c55e;
+}
+.exp-amt {
+  color: #ef4444;
+}
