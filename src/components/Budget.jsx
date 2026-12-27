@@ -112,7 +112,7 @@ function Budget({ transactions, budgets, setBudgets }) {
             />
 
             <button
-              className="add-btn flex cnt txt"
+              className="add-btn flex cnt txt rnd"
               onClick={() => setShowForm(true)}
             >
               Add Budget

@@ -47,7 +47,7 @@ body {
   --text: #1f2937;
   --text-muted: #6b7280;
   --border: #e5e7eb;
-  --accent: #7c3aed;
+  --accent: #6D5CE7;
 }
 
 /* SIDEBAR */
@@ -89,7 +89,7 @@ body {
 
 .sidebar a:hover {
   background: var(--card-bg);
-  color: white;
+  color: var(--text);
 }
 
 .nav-icon {
@@ -971,6 +971,7 @@ body {
 }
 
 .ac-hd {
+  grid-template-columns: minmax(0, 1fr) 130px 60px;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -1234,7 +1235,6 @@ body {
   text-align: center;
 }
 
-
 /*  WALLET PAGE */
 
 .wlt-hdr {
@@ -1247,6 +1247,7 @@ body {
   padding: 20px;
   border-radius: 8px;
   background: rgb(130, 58, 197);
+  color: #ffffff;
 }
 
 .wlt-bal {
@@ -1325,6 +1326,12 @@ body {
   flex-shrink: 0;
   font-size: 14px;
   font-weight: 600;
+}
+.empty-wallet {
+  padding: 20px;
+  color: var(--text-muted);
+  font-size: 14px;
+  text-align: center;
 }
 
 /* PROFILE PAGE */

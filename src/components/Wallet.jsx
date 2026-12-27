@@ -69,7 +69,7 @@ function Wallet({ transactions, accounts }) {
         <div className="wlt-trn wdt cbg txt">
           <div className="act-hrd">Wallet Transactions</div>
           {walletTransaction.length === 0 ? (
-            <p>No Wallet Transactions</p>
+            <p className="empty-wallet">No Wallet Transactions</p>
           ) : (
             walletTransaction.map((transaction, index) => (
               <div className="tran-crd spc flex" key={index}>
